@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Sandip Paul
-**A passionate Fullstack Developer || DSA Enthusiast 
+**A passionate Fullstack Developer || DSA Enthusiast** 
 
 Email Me 👉 ✉️ **paulsandip804@gmail.com** For Project or Anything Else. 😊😊
 
