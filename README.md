@@ -9,11 +9,10 @@ Email Me 👉 ✉️ **paulsandip804@gmail.com** For Project or Anything Else. �
   <!-- Snake Game Repo View -->
 
 
-<!-- GitHub Contribution Graph -->
+<!-- GitHub Contribution Calendar -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sandip0077&theme=github-compact" alt="GitHub Contribution Graph" />
+  <img src="https://ghchart.rshah.org/Sandip0077" alt="GitHub Contributions" />
 </div>
-
 ## 🚀 Coding Profiles:
 [![LeetCode](https://img.shields.io/badge/-LeetCode-FFA116?logo=leetcode&logoColor=white&style=flat-square)](https://leetcode.com/Sandip804/) [![GeeksforGeeks](https://img.shields.io/badge/-GeeksforGeeks-0F9D58?logo=geeksforgeeks&logoColor=white&style=flat-square)](https://auth.geeksforgeeks.org/user/paulsanh4uc/profile) [![Codeforces](https://img.shields.io/badge/-Codeforces-1F8ACB?logo=codeforces&logoColor=white&style=flat-square)](https://codeforces.com/profile/paulsandip804) [![Code360](https://img.shields.io/badge/-Code360-FF6F61?logo=codingninjas&logoColor=white&style=flat-square)](https://www.codingninjas.com/codestudio/profile/sandippp)
 
