@@ -8,10 +8,10 @@ Email Me 👉 ✉️ **paulsandip804@gmail.com** For Project or Anything Else. �
 
   <!-- Snake Game Repo View -->
 
-<div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
-</div>
 
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sandip0077&theme=github" alt="GitHub Contribution Graph" />
+</div>
 
 
 ## 🚀 Coding Profiles:
